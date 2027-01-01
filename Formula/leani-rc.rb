@@ -5,21 +5,21 @@ class LeaniRc < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/smart-byte/leani/releases/download/v0.2.0-rc.4/leani-v0.2.0-rc.4-aarch64-apple-darwin.tar.gz"
-      sha256 "1beae938214994cd34abbf24539ae2de876e5dff3fbacc68d5ee19a94be1a074"
+      url "https://github.com/smart-byte/leani/releases/download/v0.2.0-rc.5/leani-v0.2.0-rc.5-aarch64-apple-darwin.tar.gz"
+      sha256 "2669bb9879c9c60cf05e34fc64bcd35c7652f103c0c74b60ea09e374fa107b89"
     else
-      url "https://github.com/smart-byte/leani/releases/download/v0.2.0-rc.4/leani-v0.2.0-rc.4-x86_64-apple-darwin.tar.gz"
-      sha256 "4afeb0e44007c4ad8f34e02b97ffc7828ddd68b6e03e71dd498dbdbf1ce1890f"
+      url "https://github.com/smart-byte/leani/releases/download/v0.2.0-rc.5/leani-v0.2.0-rc.5-x86_64-apple-darwin.tar.gz"
+      sha256 "c69bf3a10b16d9e1d77b60dc8bfff5a32aa26e2a3356b7a347f130f2b9c67f6b"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/smart-byte/leani/releases/download/v0.2.0-rc.4/leani-v0.2.0-rc.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "65476af5468e3d66e4b70f66fe97124860fb4a9075ae4d310d8bf4d71f1a38dc"
+      url "https://github.com/smart-byte/leani/releases/download/v0.2.0-rc.5/leani-v0.2.0-rc.5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "de35bf727e3bf94f1eeed1a1d3e18358b6cbaf18509dd3b2591716bed2d71aae"
     else
-      url "https://github.com/smart-byte/leani/releases/download/v0.2.0-rc.4/leani-v0.2.0-rc.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3d6db4e5cbd1e0d81cb5d4b97edddcca4f2bd75ee5553a1d93129b5621725b30"
+      url "https://github.com/smart-byte/leani/releases/download/v0.2.0-rc.5/leani-v0.2.0-rc.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4d4d07e695f9621790eb3240d5d8d892c03fa16fbae71c0f2630a2c90310e3f9"
     end
   end
 
